@@ -1,1 +1,1 @@
-[Fooo](jdhfkhkdfg)
+[Fooo](#jdhfkhkdfg)
